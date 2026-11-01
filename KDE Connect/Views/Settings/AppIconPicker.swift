@@ -55,6 +55,17 @@ enum AppIcon: RawRepresentable, CaseIterable {
             return Text("Rounded Rectangle")
         }
     }
+    
+    /// Separate image sets, because alternate app icons can't be loaded by name from the asset catalog.
+    var previewImageName: String {
+        "\(rawValue ?? "AppIcon")Preview"
+    }
+
+    var image60x60: some View {
+        Image(previewImageName)
+            .background(Color.black)
+            .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+    }
 }
 
 struct AppIconPicker: View {
@@ -75,6 +86,7 @@ struct AppIconPicker: View {
                     }
                 } label: {
                     AccessibleHStack(spacing: 16) {
+                        icon.image60x60
                         icon.name
                             .foregroundColor(.primary)
                         Spacer()
