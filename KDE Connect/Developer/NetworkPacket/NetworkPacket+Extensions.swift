@@ -14,6 +14,7 @@ extension NetworkPacket {
         .pair,
         .ping,
         .MPRIS,
+        .mprisRequest,
         .share,
         .shareInternal,
         .clipboard,
@@ -28,6 +29,10 @@ extension NetworkPacket {
         .presenter,
         .runCommandRequest,
         .runCommand,
+        .systemVolume,
+        .systemVolumeRequest,
+        .lock,
+        .lockRequest,
     ]
     
     @objc

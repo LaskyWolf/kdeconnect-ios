@@ -25,6 +25,9 @@ struct DeviceDetailPluginSettingsView: View {
     @State var isRemoteInputEnabled: Bool = true
     @State var isRunCommandEnabled: Bool = true
     @State var isPresenterEnabled: Bool = true
+    @State var isMediaControlEnabled: Bool = true
+    @State var isSystemVolumeEnabled: Bool = true
+    @State var isLockDeviceEnabled: Bool = true
     
     var body: some View {
         List {
@@ -53,6 +56,15 @@ struct DeviceDetailPluginSettingsView: View {
                 if backgroundService._devices[detailsDeviceId]!._plugins[.presenter] != nil {
                     Toggle("Slideshow Remote", isOn: $isPresenterEnabled)
                 }
+                if backgroundService._devices[detailsDeviceId]!._plugins[.mediaControl] != nil {
+                    Toggle("Media Control", isOn: $isMediaControlEnabled)
+                }
+                if backgroundService._devices[detailsDeviceId]!._plugins[.systemVolume] != nil {
+                    Toggle("PC Volume", isOn: $isSystemVolumeEnabled)
+                }
+                if backgroundService._devices[detailsDeviceId]!._plugins[.lockDevice] != nil {
+                    Toggle("Lock Screen", isOn: $isLockDeviceEnabled)
+                }
             }
         }
         .navigationTitle("Plugin Settings")
@@ -79,6 +91,15 @@ struct DeviceDetailPluginSettingsView: View {
         }
         .onChange(of: isPresenterEnabled) { value in
             backgroundService._devices[detailsDeviceId]!._pluginsEnableStatus[.presenter] = value as NSNumber
+        }
+        .onChange(of: isMediaControlEnabled) { value in
+            backgroundService._devices[detailsDeviceId]!._pluginsEnableStatus[.mediaControl] = value as NSNumber
+        }
+        .onChange(of: isSystemVolumeEnabled) { value in
+            backgroundService._devices[detailsDeviceId]!._pluginsEnableStatus[.systemVolume] = value as NSNumber
+        }
+        .onChange(of: isLockDeviceEnabled) { value in
+            backgroundService._devices[detailsDeviceId]!._pluginsEnableStatus[.lockDevice] = value as NSNumber
         }
         .onAppear {
             updateValuesFromDevice()
@@ -107,6 +128,9 @@ struct DeviceDetailPluginSettingsView: View {
             isRemoteInputEnabled = fetchedDictionary[.remoteInput] ?? true
             isRunCommandEnabled = fetchedDictionary[.runCommand] ?? true
             isPresenterEnabled = fetchedDictionary[.presenter] ?? true
+            isMediaControlEnabled = fetchedDictionary[.mediaControl] ?? true
+            isSystemVolumeEnabled = fetchedDictionary[.systemVolume] ?? true
+            isLockDeviceEnabled = fetchedDictionary[.lockDevice] ?? true
         }
     }
 }

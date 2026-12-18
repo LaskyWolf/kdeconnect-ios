@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		C0DE0101B000000000000000 /* LockDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0101A000000000000000 /* LockDevice.swift */; };
+		C0DE0201B000000000000000 /* MediaControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0201A000000000000000 /* MediaControl.swift */; };
+		C0DE0202B000000000000000 /* MediaControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0202A000000000000000 /* MediaControlView.swift */; };
+		C0DE0301B000000000000000 /* SystemVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0301A000000000000000 /* SystemVolume.swift */; };
+		C0DE0302B000000000000000 /* SystemVolumeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0302A000000000000000 /* SystemVolumeView.swift */; };
 		1491F15A26AC8BD6008C1065 /* OpenSSL in Frameworks */ = {isa = PBXBuildFile; productRef = 1491F15926AC8BD6008C1065 /* OpenSSL */; };
 		1499A8DA2698BF0F00FDF493 /* LanLinkProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = 1499A8D42698BF0F00FDF493 /* LanLinkProvider.m */; };
 		1499A8DB2698BF0F00FDF493 /* LanLink.m in Sources */ = {isa = PBXBuildFile; fileRef = 1499A8D52698BF0F00FDF493 /* LanLink.m */; };
@@ -146,6 +151,11 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		C0DE0101A000000000000000 /* LockDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockDevice.swift; sourceTree = "<group>"; };
+		C0DE0201A000000000000000 /* MediaControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaControl.swift; sourceTree = "<group>"; };
+		C0DE0202A000000000000000 /* MediaControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaControlView.swift; sourceTree = "<group>"; };
+		C0DE0301A000000000000000 /* SystemVolume.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemVolume.swift; sourceTree = "<group>"; };
+		C0DE0302A000000000000000 /* SystemVolumeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemVolumeView.swift; sourceTree = "<group>"; };
 		1499A8D02698BF0F00FDF493 /* Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Bridging-Header.h"; sourceTree = "<group>"; };
 		1499A8D22698BF0F00FDF493 /* LanLinkProvider.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LanLinkProvider.h; sourceTree = "<group>"; };
 		1499A8D32698BF0F00FDF493 /* LanLink.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LanLink.h; sourceTree = "<group>"; };
@@ -353,6 +363,32 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		C0DE01000000000000000000 /* LockDevice */ = {
+			isa = PBXGroup;
+			children = (
+				C0DE0101A000000000000000 /* LockDevice.swift */,
+			);
+			path = LockDevice;
+			sourceTree = "<group>";
+		};
+		C0DE02000000000000000000 /* MediaControl */ = {
+			isa = PBXGroup;
+			children = (
+				C0DE0201A000000000000000 /* MediaControl.swift */,
+				C0DE0202A000000000000000 /* MediaControlView.swift */,
+			);
+			path = MediaControl;
+			sourceTree = "<group>";
+		};
+		C0DE03000000000000000000 /* SystemVolume */ = {
+			isa = PBXGroup;
+			children = (
+				C0DE0301A000000000000000 /* SystemVolume.swift */,
+				C0DE0302A000000000000000 /* SystemVolumeView.swift */,
+			);
+			path = SystemVolume;
+			sourceTree = "<group>";
+		};
 		1499A8CC2698BE2300FDF493 /* ObjC Network Backend */ = {
 			isa = PBXGroup;
 			children = (
@@ -441,6 +477,9 @@
 				A0D8CBD626F02C2800791D07 /* Presenter */,
 				A0D8CBD226EF08CE00791D07 /* RemoteInput */,
 				A0D8CBDB26F13A2A00791D07 /* RunCommand */,
+				C0DE01000000000000000000 /* LockDevice */,
+				C0DE02000000000000000000 /* MediaControl */,
+				C0DE03000000000000000000 /* SystemVolume */,
 			);
 			path = "Plugins and Plugin Views";
 			sourceTree = "<group>";
@@ -986,6 +1025,11 @@
 				1499A8E82698BFF300FDF493 /* KeychainItemWrapper.m in Sources */,
 				A0D8CBD826F02C6700791D07 /* PresenterView.swift in Sources */,
 				A0CA112126F3C7ED006F6EAC /* RunCommandView.swift in Sources */,
+				C0DE0101B000000000000000 /* LockDevice.swift in Sources */,
+				C0DE0201B000000000000000 /* MediaControl.swift in Sources */,
+				C0DE0202B000000000000000 /* MediaControlView.swift in Sources */,
+				C0DE0301B000000000000000 /* SystemVolume.swift in Sources */,
+				C0DE0302B000000000000000 /* SystemVolumeView.swift in Sources */,
 				A0B87287267F16E100F0EB72 /* DeviceDetailPluginSettingsView.swift in Sources */,
 				D2423C3C29148B0200616D70 /* FileTransferStatusSection.swift in Sources */,
 				D298D96B27D2C91F0053F65B /* NetworkPacketComposer.swift in Sources */,

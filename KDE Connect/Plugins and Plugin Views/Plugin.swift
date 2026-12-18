@@ -87,6 +87,21 @@ typealias ObservablePlugin = Plugin & ObservableObject
             outgoingPacketTypes: [.runCommandRequest],
             create: { RunCommand(controlDevice: $0) }
         ),
+        .mediaControl: PluginInfo(
+            supportedPacketTypes: [.MPRIS],
+            outgoingPacketTypes: [.mprisRequest],
+            create: { MediaControl(controlDevice: $0) }
+        ),
+        .systemVolume: PluginInfo(
+            supportedPacketTypes: [.systemVolume],
+            outgoingPacketTypes: [.systemVolumeRequest],
+            create: { SystemVolume(controlDevice: $0) }
+        ),
+        .lockDevice: PluginInfo(
+            supportedPacketTypes: [.lock],
+            outgoingPacketTypes: [.lockRequest],
+            create: { LockDevice(controlDevice: $0) }
+        ),
     ]
 
     static var incomingCapabilities: [NetworkPacket.`Type`] {

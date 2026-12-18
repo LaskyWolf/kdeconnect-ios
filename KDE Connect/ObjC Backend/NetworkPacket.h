@@ -67,6 +67,7 @@ FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypePair;
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypePing;
 
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeMPRIS;
+FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeMprisRequest;
 
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeShare;
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeShareRequestUpdate;
@@ -90,6 +91,12 @@ FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypePresenter;
 
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeRunCommandRequest;
 FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeRunCommand;
+
+FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeSystemVolume;
+FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeSystemVolumeRequest;
+
+FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeLock;
+FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeLockRequest;
 
 #pragma mark -
 

@@ -197,6 +197,27 @@ struct DevicesDetailView: View {
                     }
                     .accentColor(.primary)
                 }
+                
+                if device._pluginsEnableStatus[.mediaControl] as? Bool == true,
+                   let mediaControlPlugin = device._plugins[.mediaControl] as? MediaControl {
+                    NavigationLink(destination: MediaControlView(mediaControlPlugin: mediaControlPlugin)) {
+                        Label("Media Control", systemImage: "playpause")
+                    }
+                    .accentColor(.primary)
+                }
+                
+                if device._pluginsEnableStatus[.systemVolume] as? Bool == true,
+                   let systemVolumePlugin = device._plugins[.systemVolume] as? SystemVolume {
+                    NavigationLink(destination: SystemVolumeView(systemVolumePlugin: systemVolumePlugin)) {
+                        Label("PC Volume", systemImage: "speaker.wave.2")
+                    }
+                    .accentColor(.primary)
+                }
+                
+                if device._pluginsEnableStatus[.lockDevice] as? Bool == true,
+                   let lockDevicePlugin = device._plugins[.lockDevice] as? LockDevice {
+                    LockDeviceButton(lockDevicePlugin: lockDevicePlugin)
+                }
             }
             
             Section(header: Text("Device Status")) {
@@ -220,6 +241,22 @@ struct DevicesDetailView: View {
             }
         }
         .environment(\.defaultMinListRowHeight, 50) // TODO: make this dynamic with GeometryReader???
+    }
+}
+
+private struct LockDeviceButton: View {
+    @ObservedObject var lockDevicePlugin: LockDevice
+
+    var body: some View {
+        let isLocked = lockDevicePlugin.isLocked == true
+        Button {
+            lockDevicePlugin.setLocked(!isLocked)
+            notificationHapticsGenerator.notificationOccurred(.success)
+        } label: {
+            Label(isLocked ? "Unlock Screen" : "Lock Screen",
+                  systemImage: isLocked ? "lock.open" : "lock")
+        }
+        .accentColor(.primary)
     }
 }
 

@@ -218,6 +218,7 @@ NetworkPacketType const NetworkPacketTypePair                     = @"kdeconnect
 NetworkPacketType const NetworkPacketTypePing                     = @"kdeconnect.ping";
 
 NetworkPacketType const NetworkPacketTypeMPRIS                    = @"kdeconnect.mpris";
+NetworkPacketType const NetworkPacketTypeMprisRequest             = @"kdeconnect.mpris.request";
 
 NetworkPacketType const NetworkPacketTypeShare                    = @"kdeconnect.share.request";
 NetworkPacketType const NetworkPacketTypeShareRequestUpdate       = @"kdeconnect.share.request.update";
@@ -241,3 +242,9 @@ NetworkPacketType const NetworkPacketTypePresenter                = @"kdeconnect
 
 NetworkPacketType const NetworkPacketTypeRunCommandRequest        = @"kdeconnect.runcommand.request";
 NetworkPacketType const NetworkPacketTypeRunCommand               = @"kdeconnect.runcommand";
+
+NetworkPacketType const NetworkPacketTypeSystemVolume             = @"kdeconnect.systemvolume";
+NetworkPacketType const NetworkPacketTypeSystemVolumeRequest      = @"kdeconnect.systemvolume.request";
+
+NetworkPacketType const NetworkPacketTypeLock                     = @"kdeconnect.lock";
+NetworkPacketType const NetworkPacketTypeLockRequest              = @"kdeconnect.lock.request";

@@ -26,6 +26,16 @@ class KDE_Connect_Tests: XCTestCase {
         // Put teardown code here. This method is called after the invocation of each test method in the class.
     }
 
+    func testNowPlayingPositionAdvancesOnlyWhilePlaying() {
+        let start = Date()
+        var nowPlaying = NowPlaying(length: 10_000, position: 2_000, positionDate: start, isPlaying: true)
+        XCTAssertEqual(nowPlaying.position(at: start.addingTimeInterval(3)), 5_000)
+        // Never past the end of the track
+        XCTAssertEqual(nowPlaying.position(at: start.addingTimeInterval(60)), 10_000)
+        nowPlaying.isPlaying = false
+        XCTAssertEqual(nowPlaying.position(at: start.addingTimeInterval(3)), 2_000)
+    }
+
     func testSocketAddressChangesPortAndKeepsLinkLocalInterface() throws {
         var original = sockaddr_in6()
         original.sin6_len = UInt8(MemoryLayout<sockaddr_in6>.size)

@@ -56,6 +56,9 @@ FOUNDATION_EXPORT PluginID const PluginIDClipboard;
 FOUNDATION_EXPORT PluginID const PluginIDRemoteInput;
 FOUNDATION_EXPORT PluginID const PluginIDPresenter;
 FOUNDATION_EXPORT PluginID const PluginIDRunCommand;
+FOUNDATION_EXPORT PluginID const PluginIDMediaControl;
+FOUNDATION_EXPORT PluginID const PluginIDSystemVolume;
+FOUNDATION_EXPORT PluginID const PluginIDLockDevice;
 
 typedef NS_ENUM(NSUInteger, PairStatus)
 {

@@ -41,6 +41,9 @@ PluginID const PluginIDClipboard   = @"Clipboard";
 PluginID const PluginIDRemoteInput = @"RemoteInput";
 PluginID const PluginIDPresenter   = @"Presenter";
 PluginID const PluginIDRunCommand  = @"RunCommand";
+PluginID const PluginIDMediaControl = @"MediaControl";
+PluginID const PluginIDSystemVolume = @"SystemVolume";
+PluginID const PluginIDLockDevice  = @"LockDevice";
 static const NSTimeInterval kPairingTimeout = 30.0;
 static const NSInteger allowedTimestampDifferenceSeconds = 1800; // 30 minutes
 
